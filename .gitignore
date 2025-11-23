@@ -1,0 +1,38 @@
+cat > .gitignore <<'EOF'
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and model artifacts (edit to match your directories)
+/data/
+/data_raw/
+/p4/rad_vs_okay/
+/datasets/
+/models/
+/checkpoints/
+/outputs/
+*.ckpt
+*.pth
+*.h5
+
+# OS / editor
+*.swp
+.vscode/
+.idea/
+
+# Git LFS file pointer if used
+.git-lfs/
+.git_backup_/
+repo-mirror.git
+
